@@ -21,4 +21,3 @@ services:
         value: "*"
       # Set these in Render dashboard (secrets):
       # MEGABULL_API_KEY, MEGABULL_BASE_URL, GEMINI_API_KEY, API_TOKEN, etc.
-"""
