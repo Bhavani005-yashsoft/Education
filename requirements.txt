@@ -5,11 +5,8 @@ nsepython>=1.0.0
 # Historical & Multi-TF OHLCV
 yfinance>=0.2.0
 
-# Technical Indicators
-pandas-ta>=0.3.0
-
-# Backtesting & Validation
-vectorbt>=0.25.0
+# Technical Indicators (classic 0.3.x API fork; import as `pandas_ta_classic`)
+pandas-ta-classic==0.3.59
 
 # Real-Time News & Current Affairs
 feedparser>=6.0.0

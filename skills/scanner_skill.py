@@ -7,7 +7,7 @@ from dataclasses import dataclass
 from typing import Dict, List, Any, Optional, Tuple
 import pandas as pd
 import numpy as np
-import pandas_ta as ta
+import pandas_ta_classic as ta
 
 
 @dataclass

@@ -7,8 +7,10 @@ services:
     envVars:
       - key: PORT
         value: "8000"
+      # yfinance needs no API keys so the service boots cleanly with zero secrets.
+      # Switch back to "megabull" only after setting MEGABULL_API_KEY/MEGABULL_BASE_URL in the dashboard.
       - key: BROKER
-        value: "megabull"
+        value: "yfinance"
       - key: DRY_RUN
         value: "true"
       - key: ENABLE_SCHEDULER
